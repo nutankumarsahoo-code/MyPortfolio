@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="admin-container">
+
+    <section id="loginPanel" class="login-box">
+        <h1>Admin Login</h1>
+        <p>Login to manage your portfolio.</p>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter admin password">
+
+        <button id="loginBtn">Login</button>
+        <p id="loginMessage" class="message"></p>
+
+        <a href="index.html">← Back to Portfolio</a>
+    </section>
+
+    <section id="dashboard" hidden>
+        <header class="dashboard-header">
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Manage your portfolio information</p>
+            </div>
+            <button id="logoutBtn" class="logout">Logout</button>
+        </header>
+
+        <form id="portfolioForm">
+
+            <h2>Personal Information</h2>
+
+            <label for="name">Full Name</label>
+            <input id="name" type="text">
+
+            <label for="role">Professional Role</label>
+            <input id="role" type="text">
+
+            <label for="tagline">Tagline</label>
+            <input id="tagline" type="text">
+
+            <label for="about">About Me</label>
+            <textarea id="about" rows="4"></textarea>
+
+            <label for="college">College</label>
+            <input id="college" type="text">
+
+            <label for="course">Course</label>
+            <input id="course" type="text">
+
+            <label for="location">Location</label>
+            <input id="location" type="text">
+
+            <label for="email">Email</label>
+            <input id="email" type="email">
+
+            <h2>Profile and Social Links</h2>
+
+            <label for="photo">Profile Photo Path</label>
+            <input id="photo" type="text">
+
+            <label for="cv">CV File Path</label>
+            <input id="cv" type="text">
+
+            <label for="github">GitHub URL</label>
+            <input id="github" type="url">
+
+            <label for="linkedin">LinkedIn URL</label>
+            <input id="linkedin" type="url">
+
+            <h2>Skills</h2>
+            <p class="hint">Write skills separated by commas.</p>
+            <textarea id="skills" rows="3"></textarea>
+
+            <h2>Projects</h2>
+            <p class="hint">Edit project details in JSON format.</p>
+            <textarea id="projects" rows="9"></textarea>
+
+            <h2>Internships</h2>
+            <p class="hint">Write one item per line.</p>
+            <textarea id="internships" rows="4"></textarea>
+
+            <h2>Achievements</h2>
+            <p class="hint">Write one item per line.</p>
+            <textarea id="achievements" rows="4"></textarea>
+
+            <h2>Research Interests</h2>
+            <textarea id="research" rows="3"></textarea>
+
+            <div class="form-buttons">
+                <button type="submit" class="save-btn">Save Changes</button>
+                <button type="button" id="resetBtn" class="reset-btn">
+                    Reset to Default
+                </button>
+            </div>
+
+            <p id="saveMessage" class="message"></p>
+        </form>
+    </section>
+
+</div>
+
+<script src="data.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
